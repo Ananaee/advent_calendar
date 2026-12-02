@@ -1,0 +1,107 @@
+.conteneur-scene {
+  display: flex;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 20;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  /* background-color: #f0f2f5; */
+  perspective: 1000px; /* Donne l'effet de profondeur 3D */
+}
+
+.enveloppe {
+  position: relative;
+  width: 300px;
+  height: 200px;
+  background-color: #d24500; /* Couleur du fond de l'enveloppe */
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* --- LA LETTRE --- */
+.lettre {
+  position: absolute;
+  bottom: 10px;
+  left: 15px;
+  width: 270px;
+  height: 180px;
+  background-color: #ffffff;
+  padding: 20px;
+  box-sizing: border-box;
+  border-radius: 4px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  z-index: 2; /* Placée entre le fond et les rabats avant */
+  transition: transform 0.6s ease-in-out;
+  transition-delay: 0s; /* À la fermeture, la lettre redescend tout de suite */
+}
+
+.lettre h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.lettre p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.4;
+}
+
+/* --- LES RABATS AVANT (formés avec des bordures CSS) --- */
+.rabat-gauche {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-left: 150px solid #e06666;
+  border-top: 100px solid transparent;
+  border-bottom: 100px solid transparent;
+  z-index: 3;
+}
+
+.rabat-droite {
+  position: absolute;
+  top: 0;
+  right: 0;
+  border-right: 150px solid #e06666;
+  border-top: 100px solid transparent;
+  border-bottom: 100px solid transparent;
+  z-index: 3;
+}
+
+.rabat-bas {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  border-bottom: 110px solid #ea9999;
+  border-left: 150px solid transparent;
+  border-right: 150px solid transparent;
+  z-index: 3;
+}
+
+/* --- LE RABAT SUPÉRIEUR ANIMÉ --- */
+.rabat-haut {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-top: 115px solid #cc4125;
+  border-left: 150px solid transparent;
+  border-right: 150px solid transparent;
+  transform-origin: top; /* Pivote depuis le bord supérieur */
+  z-index: 4; /* Au-dessus de tout quand fermé */
+  transition: transform 0.4s ease-in-out, z-index 0.2s;
+  transition-delay: 0.4s; /* À la fermeture, attend que la lettre soit rentrée */
+}
+
+/* --- ÉTAT OUVERT --- */
+.enveloppe.ouverte .rabat-haut {
+  transform: rotateX(180deg);
+  z-index: 1; /* Passe derrière la lettre une fois ouvert */
+  transition-delay: 0s; /* S'ouvre immédiatement au clic */
+}
+
+.enveloppe.ouverte .lettre {
+  transform: translateY(-120px); /* Fait glisser la lettre vers le haut */
+  transition-delay: 0.4s; /* Attend que le rabat soit ouvert avant de monter */
+}

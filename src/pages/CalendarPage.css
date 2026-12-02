@@ -1,0 +1,101 @@
+/* Conteneur = référence de positionnement des boules */
+.tree {
+  position: relative;
+  width: min(92vw, 640px);
+  margin: 0 auto;
+  container-type: inline-size;   /* permet d'utiliser des unités cqw */
+}
+.sapin-image {
+  display: block;
+  width: 100%;
+  max-width: 1200px;
+  height: auto;
+  user-select: none;
+}
+.tree--edit { cursor: crosshair; }
+.tree--edit .bauble { pointer-events: none; }
+
+.calendar-page .nav-button {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+}
+
+/* Boule */
+.bauble {
+  position: absolute;
+  transform: translate(-50%, -50%);   /* left/top = centre de la boule */
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  transition: transform 0.2s, filter 0.2s;
+}
+.bauble img { display: block; width: 100%; height: auto; }
+
+.bauble__number {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-weight: 400;
+  font-size: 4.2cqw;                 /* proportionnel à la taille du sapin */
+  color: #1a5514;
+  /* text-shadow: 0 1px 5px rgba(0, 0, 0, 0.7); */
+  pointer-events: none;
+}
+
+.bauble:hover:not(.bauble--locked) { transform: translate(-50%, -50%) scale(1.15); }
+.bauble--locked { cursor: not-allowed; }
+.bauble--done { filter: saturate(0.5); }
+.bauble--done::after {
+  content: '✓';
+  position: absolute;
+  right: 0; bottom: 0;
+  width: 40%; aspect-ratio: 1;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  background: #2e9e4f; color: #fff;
+  font-size: 2.4cqw;
+}
+
+.bauble--today { animation: pulse 1.6s ease-in-out infinite; }
+@keyframes pulse {
+  0%, 100% { filter: drop-shadow(0 0 0 gold); }
+  50%      { filter: drop-shadow(0 0 10px gold); }
+}
+
+.bauble--shake { animation: shake 0.4s; }
+@keyframes shake {
+  0%, 100% { transform: translate(-50%, -50%); }
+  25%      { transform: translate(calc(-50% - 4px), -50%); }
+  75%      { transform: translate(calc(-50% + 4px), -50%); }
+}
+
+/* Modal */
+.modal-backdrop {
+  position: fixed; inset: 0; z-index: 100;
+  display: grid; place-items: center;
+  background: rgba(0, 0, 0, 0.65);
+}
+.modal {
+  position: relative;
+  width: min(92vw, 960px);
+  max-height: 90vh;
+  overflow: auto;
+  padding: 1.5rem;
+  border-radius: 16px;
+  background: #ffc1bd;
+  color: #535353;
+}
+.modal__close { position: absolute; top: 0.75rem; right: 0.75rem; }
+.modal__score { font-size: 2rem; font-weight: 700; }
+
+/* Toast + panneau d'édition */
+.toast {
+  position: fixed; bottom: 1.5rem; left: 50%; transform: translateX(-50%);
+  padding: 0.75rem 1.25rem; border-radius: 999px;
+  background: #222; color: #fff; z-index: 200;
+}
+.edit-panel { width: min(92vw, 640px); margin: 1rem auto; }
+.edit-panel textarea { width: 100%; height: 120px; }

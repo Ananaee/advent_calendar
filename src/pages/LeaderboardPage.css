@@ -1,0 +1,59 @@
+/* src/pages/LeaderboardPage.css */
+.leaderboard-page {
+  position: relative;
+  min-height: 100vh;
+  padding: 1.5rem 1rem 3rem;
+  text-align: center;
+}
+
+.leaderboard-subtitle { margin-top: 0; opacity: 0.8; }
+
+.leaderboard-list {
+  position: relative;
+  z-index: 1;
+  list-style: none;
+  width: min(92vw, 520px);
+  margin: 1.5rem auto 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.leaderboard-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0.7rem 1rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #222;
+  text-align: left;
+}
+.leaderboard-row--podium { font-weight: 700; }
+.leaderboard-row--me { outline: 3px solid gold; background: #fff8dc; }
+
+.leaderboard-rank { width: 2.2rem; font-size: 1.4rem; text-align: center; }
+
+.leaderboard-name { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.leaderboard-name small { font-weight: 400; opacity: 0.65; }
+
+.leaderboard-score { font-size: 1.2rem; font-weight: 700; white-space: nowrap; }
+
+.leaderboard-message { position: relative; z-index: 1; margin-top: 2rem; }
+
+/* Bouton de navigation, partagé avec CalendarPage */
+.nav-button {
+  position: relative;
+  z-index: 2;
+  display: inline-block;
+  padding: 0.55rem 1.1rem;
+  border-radius: 999px;
+  background: #c62828;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+  transition: transform 0.15s;
+}
+.nav-button:hover { transform: scale(1.05); }
