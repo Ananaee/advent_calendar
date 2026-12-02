@@ -2,20 +2,22 @@ import { useState, useEffect } from 'react';
 import Snowfall from '../components/effect/snow';
 import mailbox from '../assets/images/accueil_advent.jpg';
 import Letter from '../components/effect/letter';
+import { useNavigate } from 'react-router-dom';
 
 export function ImageCliquable() {
+  const navigate = useNavigate();
   const [afficherLettre, setAfficherLettre] = useState(false);
   const [lettreOuverte, setLettreOuverte] = useState(false);
 
   useEffect(() => {
     if (lettreOuverte) {
       const timer = setTimeout(() => {
-        window.location.href = '/advent_calendar/login';
+        navigate('/login');
       }, 5000);
 
       return () => clearTimeout(timer);
     }
-  }, [lettreOuverte]);
+  }, [lettreOuverte, navigate]);
 
   return (
     <div className="calendar-content">
