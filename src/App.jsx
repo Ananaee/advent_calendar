@@ -16,7 +16,7 @@ import LeaderboardPage from './pages/LeaderboardPage'
 export default function App() {
   return (
     <AuthProvider>
-      <BrowserRouter basename="/advent_calendar">
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/login" element={<LoginPage />} />
