@@ -10,7 +10,7 @@ export function ImageCliquable() {
   useEffect(() => {
     if (lettreOuverte) {
       const timer = setTimeout(() => {
-        window.location.href = '/login';
+        window.location.href = '/advent_calendar/login';
       }, 5000);
 
       return () => clearTimeout(timer);
