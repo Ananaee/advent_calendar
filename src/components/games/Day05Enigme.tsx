@@ -18,28 +18,28 @@ const ENIGMES: Enigme[] = [
   },
   {
     question: 'Monsieur et Madame Relande ont un fils.',
-    reponses: ['guy','voisin'],
+    reponses: ['guy','voisin', 'gui'],
     affichage: 'Guy ( guirlande lol )',
     indice: 'Le voisin quoi',
   },
   {
     question:
       "Lorsque l\'hiver arrive, je n\'ai presque plus de feuilles. Pourtant, je ne suis pas un arbre.",
-    reponses: ['calendrier'],
+    reponses: ['calendrier', 'calendrie'],
     affichage: 'Un calendrier',
     indice: 'Sous ton nez',
   },
   {
     question:
       "J'ai 13 carreaux mais aucune fenêtre. Qui suis-je ?",
-    reponses: ['cartes', 'jeu de cartes', 'jeu de carte'],
+    reponses: ['cartes', 'jeu de cartes', 'jeu de carte', 'carte'],
     affichage: 'Un jeu de cartes',
     indice: 'Demande à Caro',
   },
   {
     question:
       "Quand je mange, je grandis. Quand je bois, je meurs. Qui suis-je ?",
-    reponses: ['feu', 'feu de bois'],
+    reponses: ['feu', 'feu de bois', 'feu de cheminee', 'braise', 'braises', 'feux'],
     affichage: 'Un feu',
     indice: 'Think outside the box.',
   },
