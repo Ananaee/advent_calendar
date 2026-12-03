@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { supabase } from '../lib/supabase'
-import Snowfall from '../components/effect/snow'
+// import Snowfall from '../components/effect/snow'
 import './LoginPage.css'
 
 type Mode = 'login' | 'signup'
@@ -80,7 +80,7 @@ export default function LoginPage() {
 
   return (
     <div className="login-page">
-      <Snowfall />
+      {/* <Snowfall /> */}
 
       <div className="login-card">
         <div className="login-header">
