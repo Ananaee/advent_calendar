@@ -60,7 +60,7 @@ const MORPHISME: Morphisme[] = [
   {
     image: img7,
     nom: 'Guillaume',
-    reponses: ['niska'],
+    reponses: ['niska', 'rappeur'],
     affichage: 'Guillaume et Niska',
   },
 ]
