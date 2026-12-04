@@ -68,9 +68,7 @@ export default function CalendarPage() {
   return (
     <div className="calendar-page">
       <Snowfall />
-        <Link to="/leaderboard" className="nav-button">
-            🏆 Classement
-        </Link>
+        
       <h1>Bienvenue sur le calendrier de l'Avent !</h1>
       <h4>Fait avec amour par le génie de la famille</h4>
 
@@ -88,7 +86,9 @@ export default function CalendarPage() {
           />
         ))}
       </div>
-
+        <Link to="/leaderboard" className="nav-button">
+            🏆 Classement
+        </Link>
       {EDIT_MODE && (
         <div className="edit-panel">
           <p>Clique sur le sapin pour placer la case <strong>{editDay}</strong></p>
