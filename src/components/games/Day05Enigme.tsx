@@ -17,14 +17,14 @@ const ENIGMES: Enigme[] = [
     indice: 'En ce moment…',
   },
   {
-    question: 'Monsieur et Madame Relande ont un fils.',
-    reponses: ['guy','voisin', 'gui'],
+    question: 'Monsieur et Madame Relande ont un fils. Comment s\'appelle-t-il ?',
+    reponses: ['guy','voisin', 'gui', 'guirlande'],
     affichage: 'Guy ( guirlande lol )',
     indice: 'Le voisin quoi',
   },
   {
     question:
-      "Lorsque l\'hiver arrive, je n\'ai presque plus de feuilles. Pourtant, je ne suis pas un arbre.",
+      "Lorsque l\'hiver arrive, je n\'ai presque plus de feuilles. Pourtant, je ne suis pas un arbre. Qui suis-je ?",
     reponses: ['calendrier', 'calendrie'],
     affichage: 'Un calendrier',
     indice: 'Sous ton nez',
