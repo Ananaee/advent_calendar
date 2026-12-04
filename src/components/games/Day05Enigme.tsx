@@ -19,7 +19,7 @@ const ENIGMES: Enigme[] = [
   {
     question: 'Monsieur et Madame Relande ont un fils. Comment s\'appelle-t-il ?',
     reponses: ['guy','voisin', 'gui', 'guirlande'],
-    affichage: 'Guy ( guirlande lol )',
+    affichage: 'Guy ( guirlande )',
     indice: 'Le voisin quoi',
   },
   {
