@@ -2,6 +2,14 @@
 import { useRef, useState, type FormEvent } from 'react'
 import type { GameProps } from './types'
 
+const champStyle = {
+    padding: '0.5rem',
+    fontSize: '1rem',
+    color: '#222',
+    backgroundColor: '#fff',
+    minWidth: 0,
+  } as const
+
 interface Questions {
   question: string
   reponses: string[] // réponses acceptées, déjà normalisées (minuscules, sans accents)
@@ -176,7 +184,7 @@ export default function Day20Quiz({ onFinish }: GameProps) {
               onChange={(e) => setSaisie(e.target.value)}
               placeholder="Ta réponse"
               autoFocus
-              style={{ padding: '0.5rem', fontSize: '1rem', color: '#fdfcfc', minWidth: 0 }}
+              style={champStyle}
             />
             <button type="submit" style={{ padding: '0.5rem 1rem', cursor: 'pointer' }}>
               Valider

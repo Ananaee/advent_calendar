@@ -71,6 +71,14 @@ function normaliser(texte: string): string {
     .replace(/^(un|une|le|la|les|l|des|d) /, '')
 }
 
+const champStyle = {
+    padding: '0.5rem',
+    fontSize: '1rem',
+    color: '#222',
+    backgroundColor: '#fff',
+    minWidth: 0,
+  } as const
+
 const estCorrect = (saisie: string, attendues: string[]) =>
   attendues.map(normaliser).includes(normaliser(saisie))
 
@@ -158,7 +166,7 @@ export default function Day05Enigmes({ onFinish }: GameProps) {
               onChange={(e) => setSaisie(e.target.value)}
               placeholder="Ta réponse"
               autoFocus
-              style={{ padding: '0.5rem', fontSize: '1rem', color: '#ffffff', minWidth: 0 }}
+              style={champStyle}
             />
             <button type="submit" style={{ padding: '0.5rem 1rem', cursor: 'pointer' }}>
               Valider

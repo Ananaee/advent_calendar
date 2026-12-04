@@ -68,6 +68,14 @@ export default function Day18Anagramme({ onFinish }: GameProps) {
   const fini = perdu || gagne
   const score = gagne ? SCORES_VICTOIRE[viesPerdues] : SCORES_DEFAITE[resolues]
 
+  const champStyle = {
+    padding: '0.5rem',
+    fontSize: '1rem',
+    color: '#222',
+    backgroundColor: '#fff',
+    minWidth: 0,
+  } as const
+
   function verifier(e: FormEvent) {
     e.preventDefault()
     if (fini || reussi) return
@@ -173,7 +181,7 @@ export default function Day18Anagramme({ onFinish }: GameProps) {
               onChange={(e) => setSaisie(e.target.value)}
               placeholder="Ton mot"
               autoFocus
-              style={{ padding: '0.5rem', fontSize: '1rem', color: '#fcf9f9', minWidth: 0 }}
+              style={champStyle}
             />
             <button type="submit" style={{ padding: '0.5rem 1rem', cursor: 'pointer' }}>
               Valider

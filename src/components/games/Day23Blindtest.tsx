@@ -148,6 +148,14 @@ const EXTRAITS: Extrait[] = [
   
 ]
 
+const champStyle = {
+    padding: '0.5rem',
+    fontSize: '1rem',
+    color: '#222',
+    backgroundColor: '#fff',
+    minWidth: 0,
+  } as const
+
 const MAX_ECOUTES = 3
 const POINTS_MAX = EXTRAITS.length * 2 // 1 pt titre + 1 pt interprète par extrait
 
@@ -354,13 +362,13 @@ export default function Day23Blindtest({ onFinish }: GameProps) {
             onChange={(e) => setSaisieTitre(e.target.value)}
             placeholder="Titre de la chanson"
             autoFocus
-            style={{ padding: '0.5rem', fontSize: '1rem', color: '#ffffff', minWidth: 0 }}
+            style={champStyle}
           />
           <input
             value={saisieInterprete}
             onChange={(e) => setSaisieInterprete(e.target.value)}
             placeholder="Interprète"
-            style={{ padding: '0.5rem', fontSize: '1rem', color: '#ffffff', minWidth: 0 }}
+            style={champStyle}
           />
           <button type="submit" style={{ padding: '0.5rem 1rem', cursor: 'pointer' }}>
             Valider

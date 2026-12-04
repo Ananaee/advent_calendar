@@ -218,6 +218,14 @@ export default function Day12QuizMiss({ onFinish }: GameProps) {
     onFinish(score)
   }
 
+  const champStyle = {
+    padding: '0.5rem',
+    fontSize: '1rem',
+    color: '#222',
+    backgroundColor: '#fff',
+    minWidth: 0,
+  } as const
+
   const essaisRestants = MAX_ESSAIS - erreurs
 
   return (
@@ -246,7 +254,7 @@ export default function Day12QuizMiss({ onFinish }: GameProps) {
               onChange={(e) => setSaisie(e.target.value)}
               placeholder="Ta réponse"
               autoFocus
-              style={{ padding: '0.5rem', fontSize: '1rem', color: '#fdfcfc', minWidth: 0 }}
+              style={champStyle}
             />
             <button type="submit" style={{ padding: '0.5rem 1rem', cursor: 'pointer' }}>
               Valider

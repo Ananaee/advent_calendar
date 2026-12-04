@@ -85,6 +85,14 @@ const SCORES = [
   0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100,
 ]
 
+const champStyle = {
+    padding: '0.5rem',
+    fontSize: '1rem',
+    color: '#222',
+    backgroundColor: '#fff',
+    minWidth: 0,
+  } as const
+
 function normaliser(texte: string): string {
   return texte
     .toLowerCase()
@@ -154,13 +162,13 @@ export default function Day14Musique({ onFinish }: GameProps) {
             onChange={(e) => setSaisieTitre(e.target.value)}
             placeholder="Titre de la chanson"
             autoFocus
-            style={{ padding: '0.5rem', fontSize: '1rem', color: '#ffffff', minWidth: 0 }}
+            style={champStyle}
           />
           <input
             value={saisieInterprete}
             onChange={(e) => setSaisieInterprete(e.target.value)}
             placeholder="Interprète de la chanson"
-            style={{ padding: '0.5rem', fontSize: '1rem', color: '#ffffff', minWidth: 0 }}
+            style={champStyle}
           />
           <button type="submit" style={{ padding: '0.5rem 1rem', cursor: 'pointer' }}>
             Valider

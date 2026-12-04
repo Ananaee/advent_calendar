@@ -219,6 +219,14 @@ export default function Day08Rebus({ onFinish }: GameProps) {
   const fini = derniere && statut !== 'en_cours'
   const essaisRestants = MAX_ESSAIS - erreurs
 
+  const champStyle = {
+    padding: '0.5rem',
+    fontSize: '1rem',
+    color: '#222',
+    backgroundColor: '#fff',
+    minWidth: 0,
+  } as const
+
   function verifier(e: FormEvent) {
     e.preventDefault()
     if (statut !== 'en_cours' || !saisie.trim()) return
@@ -280,7 +288,7 @@ export default function Day08Rebus({ onFinish }: GameProps) {
               onChange={(e) => setSaisie(e.target.value)}
               placeholder="Ta réponse"
               autoFocus
-              style={{ padding: '0.5rem', fontSize: '1rem', color: '#ffffff', minWidth: 0 }}
+              style={champStyle}
             />
             <button type="submit" style={{ padding: '0.5rem 1rem', cursor: 'pointer' }}>
               Valider
