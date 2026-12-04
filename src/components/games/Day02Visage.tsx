@@ -54,7 +54,7 @@ const MORPHISME: Morphisme[] = [
   {
     image: img6,
     nom: 'Papa',
-    reponses: ['jean luc melenchon', 'melenchon' ,'melenchon '],
+    reponses: ['jean luc melenchon', 'melenchon'],
     affichage: 'Papa et Jean-Luc Mélenchon',
   },
   {
