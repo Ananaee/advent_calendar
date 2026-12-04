@@ -24,7 +24,7 @@ const MORPHISME: Morphisme[] = [
   {
     image: img1,
     nom: 'Papa',
-    reponses: ['teddy riner', 'teddy', 'riner'],
+    reponses: ['teddy riner', 'teddy', 'riner', 'teddy rinner', 'rinner'],
     affichage: 'Papa et Teddy Riner',
   },
   {
@@ -36,7 +36,7 @@ const MORPHISME: Morphisme[] = [
   {
     image: img3,
     nom: 'Anaé',
-    reponses: ['josephine ange gardien', 'ange gardien', 'josephine', 'mimi mathy', 'mimi', 'michele mathy'],
+    reponses: ['josephine ange gardien', 'ange gardien', 'josephine', 'mimi mathy', 'mimi', 'michele mathy', 'mimie', 'mimie mathy'],
     affichage: 'Anaé et Mimi Mathy',
   },
   {
@@ -54,7 +54,7 @@ const MORPHISME: Morphisme[] = [
   {
     image: img6,
     nom: 'Papa',
-    reponses: ['jean luc melenchon', 'melenchon'],
+    reponses: ['jean luc melenchon', 'melenchon' ,'melenchon '],
     affichage: 'Papa et Jean-Luc Mélenchon',
   },
   {
