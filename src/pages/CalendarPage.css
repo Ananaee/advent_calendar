@@ -16,9 +16,10 @@
 .tree--edit .bauble { pointer-events: none; }
 
 .calendar-page .nav-button {
-  position: absolute;
-  top: 1rem;
-  right: 1rem;
+  position: center;
+  top: 0rem;
+  bottom:1rem;
+  
 }
 
 /* Boule */

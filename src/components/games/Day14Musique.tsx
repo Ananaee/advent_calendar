@@ -11,69 +11,69 @@ interface Questions {
 const QUESTIONS: Questions[] = [
   {
     question:
-      'En mi pueblo, todos hablan mal de mí. Sin embargo, no hago daño a nadie. Simplemente, no sigo el mismo camino que los demás.',
+      'No, a la gente buena no le gusta eso. Seguimos un camino diferente al de ellos. Todo el mundo habla mal de mi. A excepcion del mudo, claro.',
     reponses_titre: ['mauvaise reputation'],
     reponses_interprete: ['georges brassens', 'brassens'],
     affichage: 'La Mauvaise réputation de Georges Brassens',
   },
   {
     question:
-      'I am ready to change everything, to learn new ways and to do whatever it takes, just so you can love me again.',
+      'I will find your soul, in the cold, in the flames. I will put a magic trick on you, so you can love me again.',
     reponses_titre: ['pour que tu m aimes encore'],
     reponses_interprete: ['celine dion', 'celine'],
     affichage: "Pour que tu m'aimes encore de Céline Dion",
   },
   {
     question:
-      "Tu me fais perdre la tête, je tourne encore et encore autour de toi. Je ne peux pas m'empêcher de revenir vers toi.",
+      "Pour débuter, il est en train de danser, de tous les cotés, il est en train de tourner.",
     reponses_titre: ['li tourner'],
     reponses_interprete: ['alain ramanisum', 'ramanisum'],
     affichage: "Li tourner d'Alain Ramanisum",
   },
   {
     question:
-      'No soy perfecta, pero sigo adelante. Aunque la vida me ponga obstáculos, siempre mantengo la cabeza alta y creo en mí misma.',
-    reponses_titre: ['ma philosophie'],
-    reponses_interprete: ['amel bent'],
-    affichage: "Ma philosophie d'Amel Bent",
+      'I was walking on the avenue. The heart open to the unknown. I wanted to say hello to anyone. Anyone and it was you.',
+    reponses_titre: ['champs-elysees', 'champs elysees', 'champselysees', 'champs-elysee', 'champs elysee', 'champselysee' ],
+    reponses_interprete: ['joe dassin', 'dassin'],
+    affichage: "Les Champs-Elysées de Joe Dassin",
   },
   {
     question:
-      "It's freezing outside! Put something warm on your head before going out into the snow. Don't forget your winter clothes!",
-    reponses_titre: ['fous ta cagoule'],
-    reponses_interprete: ['fatal bazooka', 'fatal'],
-    affichage: 'Fous ta cagoule de Fatal Bazooka',
+      "Travaille, travaille, travaille, travaille, travaille, travaille.",
+    reponses_titre: ['work'],
+    reponses_interprete: ['rihanna', 'drake' , 'rihanna drake', 'rihanna et draka', 'rihana'],
+    affichage: 'Work de Rihanna (feat. Drake)',
   },
   {
     question:
-      'Si no tienes pareja y alguien quiere conquistar tu corazón, debe demostrar que realmente quiere estar contigo.',
-    reponses_titre: ['single ladies'],
-    reponses_interprete: ['beyonce'],
-    affichage: 'Single Ladies de Beyoncé',
+      'But it doesn\'t necessarily mean become attached and poison ourselves, with an arrow that deludes us."',
+    reponses_titre: ['on s\'attache', 'attache', 'on s attache'],
+    reponses_interprete: ['Christophe mae', 'mae', 'christophe'],
+    affichage: 'On s\'attache de Christophe Maé',
   },
   {
     question:
-      'I am looking for someone special, someone who wants to share moments with me and perhaps begin a beautiful relationship.',
-    reponses_titre: ['partenaire particulier'],
-    reponses_interprete: ['partenaire particulier'],
-    affichage: 'Partenaire Particulier de Partenaire Particulier',
+      'Let\'s go children of fatherland! The day of glory has come. ',
+    reponses_titre: ['marseillaise'],
+    reponses_interprete: ['france', 'garde republicaine'],
+    affichage: 'La Marseillaise eh oui',
   },
   {
     question:
-      'Imagina un mundo sin fronteras, sin guerras, sin religiones que nos separen. Un mundo donde todos podamos vivir juntos en paz.',
+      'Imagina a todas las personas compartiendo todo el mundo. Puedes decir que soy un sonador, pero no soy el unico.',
     reponses_titre: ['imagine'],
     reponses_interprete: ['john lennon', 'lennon'],
     affichage: 'Imagine de John Lennon',
   },
   {
     question:
-      "La nuit devient effrayante, les monstres sortent de l'ombre et une atmosphère terrifiante envahit les rues. Tu ferais mieux de ne pas sortir seul !",
-    reponses_titre: ['thriller'],
-    reponses_interprete: ['michael jackson', 'jackson'],
-    affichage: 'Thriller de Michael Jackson',
+      "My country, crazy boat. Where are they taking us? ",
+    reponses_titre: ['bato fou', 'bateau fou', 'batofou', 'bateaufou'],
+    reponses_interprete: ['ziskakan'],
+    affichage: 'Bato fou de Ziskakan',
   },
   {
-    question: "Je veux t'aimer et te traiter bien. Je veux t'aimer chaque jour et chaque nuit.",
+    question: "Nous partagerons la même chambre , ouai. Pour que Jah fournisse le pain. Est-ce de l'amour ? Est-ce de l'amour ? Est-ce de l'amour ? Est-ce de l'amour que je ressens?",
     reponses_titre: ['is this love'],
     reponses_interprete: ['bob marley', 'marley'],
     affichage: 'Is This Love de Bob Marley',
