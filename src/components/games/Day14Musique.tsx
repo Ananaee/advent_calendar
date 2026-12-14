@@ -19,15 +19,15 @@ const QUESTIONS: Questions[] = [
   {
     question:
       'I will find your soul, in the cold, in the flames. I will put a magic trick on you, so you can love me again.',
-    reponses_titre: ['pour que tu m aimes encore'],
-    reponses_interprete: ['celine dion', 'celine'],
+    reponses_titre: ['pour que tu m aimes encore', 'tu m aimes encore', 'tu m\'aimes encore', 'pour que tu m\'aimes encore'],
+    reponses_interprete: ['celine dion', 'celine', 'dion'],
     affichage: "Pour que tu m'aimes encore de Céline Dion",
   },
   {
     question:
       "Pour débuter, il est en train de danser, de tous les cotés, il est en train de tourner.",
-    reponses_titre: ['li tourner'],
-    reponses_interprete: ['alain ramanisum', 'ramanisum'],
+    reponses_titre: ['li tourner', 'li tourne', 'tourner', 'tourne', 'litourner', 'litourne'],
+    reponses_interprete: ['alain ramanisum', 'ramanisum', 'mauricien'],
     affichage: "Li tourner d'Alain Ramanisum",
   },
   {
@@ -41,7 +41,7 @@ const QUESTIONS: Questions[] = [
     question:
       "Travaille, travaille, travaille, travaille, travaille, travaille.",
     reponses_titre: ['work'],
-    reponses_interprete: ['rihanna', 'drake' , 'rihanna drake', 'rihanna et draka', 'rihana'],
+    reponses_interprete: ['rihanna', 'drake' , 'rihanna drake', 'rihanna et draka', 'rihana', 'riri'],
     affichage: 'Work de Rihanna (feat. Drake)',
   },
   {
